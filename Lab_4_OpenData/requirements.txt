@@ -1,0 +1,4 @@
+selenium>=4.6
+beautifulsoup4
+lxml
+pandas

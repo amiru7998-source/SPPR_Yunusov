@@ -1,0 +1,93 @@
+[
+  {
+    "doc_id": "c1_patent",
+    "filename": "cluster1_patent_overview.txt",
+    "title": "Патентный обзор — изобретения",
+    "date": "2026-11-01",
+    "author": "Комаров Г.",
+    "access_level": "public",
+    "cluster": "patents_inventions",
+    "version": "current",
+    "format": "txt",
+    "has_table": false,
+    "is_scan": false
+  },
+  {
+    "doc_id": "c2_utility",
+    "filename": "cluster2_utility_models.txt",
+    "title": "Полезные модели",
+    "date": "2026-11-01",
+    "author": "Комаров Г.",
+    "access_level": "public",
+    "cluster": "utility_models",
+    "version": "current",
+    "format": "txt",
+    "has_table": false,
+    "is_scan": false
+  },
+  {
+    "doc_id": "c3_nps_v2",
+    "filename": "cluster3_nps_reglament_v2_current.txt",
+    "title": "Регламент NPS v2",
+    "date": "2026-12-01",
+    "author": "ЦКО",
+    "access_level": "internal",
+    "cluster": "nps",
+    "version": "current",
+    "format": "txt",
+    "has_table": false,
+    "is_scan": false
+  },
+  {
+    "doc_id": "c3_nps_v1",
+    "filename": "cluster3_nps_reglament_v1_old.txt",
+    "title": "Регламент NPS v1 (устарел)",
+    "date": "2024-01-15",
+    "author": "Маркетинг",
+    "access_level": "internal",
+    "cluster": "nps",
+    "version": "old",
+    "format": "txt",
+    "has_table": false,
+    "is_scan": false
+  },
+  {
+    "doc_id": "c4_appeals",
+    "filename": "cluster4_appeals_policy.txt",
+    "title": "Политика обращений",
+    "date": "2026-10-01",
+    "author": "Амир / Глеб",
+    "access_level": "internal",
+    "cluster": "appeals",
+    "version": "current",
+    "format": "txt",
+    "has_table": false,
+    "is_scan": false
+  },
+  {
+    "doc_id": "c5_tariffs",
+    "filename": "cluster5_delivery_tariffs.txt",
+    "title": "Тарифы доставки",
+    "date": "2026-09-01",
+    "author": "Логистика",
+    "access_level": "public",
+    "cluster": "delivery",
+    "version": "current",
+    "format": "txt",
+    "has_table": true,
+    "is_scan": false
+  },
+  {
+    "doc_id": "c5_scan",
+    "filename": "cluster5_scan_ocr_shipping_note.txt",
+    "title": "Скан накладной (OCR)",
+    "date": "2024-10-20",
+    "author": "OCR",
+    "access_level": "public",
+    "cluster": "delivery",
+    "version": "current",
+    "format": "txt_ocr_scan",
+    "has_table": false,
+    "is_scan": true
+  }
+]

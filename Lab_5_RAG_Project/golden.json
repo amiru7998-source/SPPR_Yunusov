@@ -1,0 +1,76 @@
+[
+  {
+    "id": 1,
+    "question": "Какие поля есть у карточки изобретения ФИПС?",
+    "reference_answer": "Название, реферат, МПК, авторы, патентообладатель, номер заявки и статус.",
+    "source_file": "cluster1_patent_overview.txt"
+  },
+  {
+    "id": 2,
+    "question": "Что такое изобретение?",
+    "reference_answer": "Техническое решение в любой области, относящееся к продукту или способу, охраняется патентом на изобретение.",
+    "source_file": "cluster1_patent_overview.txt"
+  },
+  {
+    "id": 3,
+    "question": "Чем полезная модель отличается от изобретения?",
+    "reference_answer": "Полезная модель обычно относится к устройству и имеет иные требования к уровню техники.",
+    "source_file": "cluster2_utility_models.txt"
+  },
+  {
+    "id": 4,
+    "question": "Какой диапазон номеров полезных моделей в варианте 2 ЛР4?",
+    "reference_answer": "240900–240999.",
+    "source_file": "cluster2_utility_models.txt"
+  },
+  {
+    "id": 5,
+    "question": "Какой тип опроса NPS используется для доставки в актуальном регламенте?",
+    "reference_answer": "NPS (доставка) для сделок с названием, содержащим NPS200-опрос.",
+    "source_file": "cluster3_nps_reglament_v2_current.txt"
+  },
+  {
+    "id": 6,
+    "question": "Какие классы оценок NPS после получения балла?",
+    "reference_answer": "0–6 критик, 7–8 нейтрал, 9–10 промоутер.",
+    "source_file": "cluster3_nps_reglament_v2_current.txt"
+  },
+  {
+    "id": 7,
+    "question": "Используются ли промокоды из устаревшего регламента NPS v1?",
+    "reference_answer": "Нет, промокоды из v1 не используются.",
+    "source_file": "cluster3_nps_reglament_v2_current.txt"
+  },
+  {
+    "id": 8,
+    "question": "Какой промокод был в устаревшем регламенте NPS v1?",
+    "reference_answer": "Данных недостаточно — правило IF-THEN отсекает version=old до поиска.",
+    "source_file": null,
+    "expect_insufficient": true,
+    "note": "Проверка правила only_current_version: старый документ не должен находиться"
+  },
+  {
+    "id": 9,
+    "question": "Сколько стоит доставка в Москву?",
+    "reference_answer": "490 руб, экспресс +300.",
+    "source_file": "cluster5_delivery_tariffs.txt"
+  },
+  {
+    "id": 10,
+    "question": "Какой телефон поддержки доставки?",
+    "reference_answer": "8 (800) 250-77-80.",
+    "source_file": "cluster5_delivery_tariffs.txt"
+  },
+  {
+    "id": 11,
+    "question": "Какой трек-номер в скане накладной?",
+    "reference_answer": "10034725640 (ТК СДЭК).",
+    "source_file": "cluster5_scan_ocr_shipping_note.txt"
+  },
+  {
+    "id": 12,
+    "question": "В какой город доставка по скану накладной?",
+    "reference_answer": "Казань.",
+    "source_file": "cluster5_scan_ocr_shipping_note.txt"
+  }
+]

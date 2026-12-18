@@ -1,0 +1,6 @@
+{
+  "appid": "YOUR_WOLFRAM_APPID",
+  "base_url": "https://api.wolframalpha.com/v2/query",
+  "timeout_sec": 20,
+  "output_dir": "output"
+}
